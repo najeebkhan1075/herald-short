@@ -1,0 +1,56 @@
+{
+ "duration_s": 55.691,
+ "flash": [
+  121,
+  125
+ ],
+ "fps": 30,
+ "note": "1 hook ferry bow doors open capsizing golden no people, 2 Zeebrugge harbour departure ro-ro deck crowd, 3 aboard cars lorries bow doors open bridge, 4 bridge no warning light bow wave pours car deck floods list grows no people, 5 capsized on sandbank golden no people, 6 tray of water analogy tilt rush flip, 7 free surface open car deck sloshing no people, 8 reforms doors closing bridge indicator green camera, 9 memorial wreath golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 121
+  },
+  {
+   "id": 2,
+   "a": 121,
+   "b": 390
+  },
+  {
+   "id": 3,
+   "a": 390,
+   "b": 662
+  },
+  {
+   "id": 4,
+   "a": 662,
+   "b": 879
+  },
+  {
+   "id": 5,
+   "a": 879,
+   "b": 1042
+  },
+  {
+   "id": 6,
+   "a": 1042,
+   "b": 1315
+  },
+  {
+   "id": 7,
+   "a": 1315,
+   "b": 1423
+  },
+  {
+   "id": 8,
+   "a": 1423,
+   "b": 1559
+  },
+  {
+   "id": 9,
+   "a": 1559,
+   "b": 1671
+  }
+ ]
+}

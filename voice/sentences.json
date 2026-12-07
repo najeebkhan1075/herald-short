@@ -1,0 +1,112 @@
+{
+ "full_duration": 55.690875,
+ "sentence_sum_raw": 62.977749,
+ "scale": 0.8842944672411203,
+ "sentences": [
+  {
+   "sentence": "A ferry sailed with its front doors wide open, and capsized in about ninety seconds.",
+   "start": 0.0,
+   "end": 4.024,
+   "duration": 4.024,
+   "words": 15
+  },
+  {
+   "sentence": "On the sixth of March, nineteen eighty-seven, the Herald of Free Enterprise left Zeebrugge for Dover.",
+   "start": 4.024,
+   "end": 8.571,
+   "duration": 4.548,
+   "words": 16
+  },
+  {
+   "sentence": "She was a roll-on, roll-off ferry, built for cars and lorries to drive straight through her open car deck.",
+   "start": 8.571,
+   "end": 13.014,
+   "duration": 4.443,
+   "words": 19
+  },
+  {
+   "sentence": "Aboard were four hundred and fifty-nine passengers, eighty crew, and more than a hundred vehicles.",
+   "start": 13.014,
+   "end": 17.116,
+   "duration": 4.102,
+   "words": 15
+  },
+  {
+   "sentence": "Her bow doors should have closed before she moved, but the crewman responsible had fallen asleep, and nobody checked.",
+   "start": 17.116,
+   "end": 22.083,
+   "duration": 4.967,
+   "words": 19
+  },
+  {
+   "sentence": "From the bridge, the captain could not see them, and no warning light showed they were open.",
+   "start": 22.083,
+   "end": 25.897,
+   "duration": 3.814,
+   "words": 17
+  },
+  {
+   "sentence": "As she gathered speed, her bow wave poured through the opening onto the car deck.",
+   "start": 25.897,
+   "end": 29.292,
+   "duration": 3.395,
+   "words": 15
+  },
+  {
+   "sentence": "Luckily, she rested on a sandbank in shallow water.",
+   "start": 29.292,
+   "end": 31.953,
+   "duration": 2.661,
+   "words": 9
+  },
+  {
+   "sentence": "Unluckily, one hundred and ninety-three people died.",
+   "start": 31.953,
+   "end": 34.746,
+   "duration": 2.792,
+   "words": 7
+  },
+  {
+   "sentence": "It is like carrying a wide tray of water.",
+   "start": 34.746,
+   "end": 37.119,
+   "duration": 2.373,
+   "words": 9
+  },
+  {
+   "sentence": "Tilt it slightly, and the water rushes to the low side.",
+   "start": 37.119,
+   "end": 39.832,
+   "duration": 2.714,
+   "words": 11
+  },
+  {
+   "sentence": "That rush pulls it further over, so more water rushes across, until the whole tray flips.",
+   "start": 39.832,
+   "end": 43.83,
+   "duration": 3.997,
+   "words": 16
+  },
+  {
+   "sentence": "That is the free surface effect, and her open car deck gave the sea room to do it.",
+   "start": 43.83,
+   "end": 47.434,
+   "duration": 3.604,
+   "words": 18
+  },
+  {
+   "sentence": "Afterwards, ferries gained bridge door indicators and cameras, and doors had to close before leaving berth.",
+   "start": 47.434,
+   "end": 51.982,
+   "duration": 4.548,
+   "words": 16
+  },
+  {
+   "sentence": "Today, memorials remember the one hundred and ninety-three people who never came home.",
+   "start": 51.982,
+   "end": 55.691,
+   "duration": 3.709,
+   "words": 13
+  }
+ ]
+}
